@@ -1,6 +1,6 @@
 {
  "app": "pajama-stockroom",
- "updatedAt": "2026-12-01T18:12:23.517Z",
+ "updatedAt": "2026-12-01T18:12:28.796Z",
  "patterns": {
   "p01": {
    "name": "Santa & Candy Canes",
@@ -165,15 +165,21 @@
     "M": 1,
     "L": 1,
     "XL": 1,
-    "2XL": 1,
+    "2XL": 0,
     "3XL": 0,
     "3Y": 2
    },
-   "updatedAt": "2026-12-01T18:12:20.395Z",
+   "updatedAt": "2026-12-01T18:12:22.937Z",
    "sales": {
     "smx50l1klueij": {
      "t": "2026-12-01T18:12:19.893Z",
      "size": "3XL",
+     "price": 35000,
+     "full": 35000
+    },
+    "smx50l3j6f3li": {
+     "t": "2026-12-01T18:12:22.434Z",
+     "size": "2XL",
      "price": 35000,
      "full": 35000
     }
