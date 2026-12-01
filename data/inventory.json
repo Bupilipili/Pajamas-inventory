@@ -1,6 +1,6 @@
 {
  "app": "pajama-stockroom",
- "updatedAt": "2026-11-27T15:43:37.396Z",
+ "updatedAt": "2026-12-01T18:10:18.834Z",
  "patterns": {
   "p01": {
    "name": "Santa & Candy Canes",
@@ -73,14 +73,22 @@
     "11Y": 1,
     "12Y": 1,
     "13Y": 1,
-    "S": 1,
+    "S": 0,
     "M": 0,
     "L": 0,
     "XL": 1,
     "2XL": 0,
     "3XL": 0
    },
-   "updatedAt": "2026-11-22T18:36:10.368Z"
+   "updatedAt": "2026-12-01T18:10:15.431Z",
+   "sales": {
+    "smx50id591uxj": {
+     "t": "2026-12-01T18:10:14.926Z",
+     "size": "S",
+     "price": 35000,
+     "full": 35000
+    }
+   }
   },
   "p04": {
    "name": "Red Tartan Button-Trouser",
