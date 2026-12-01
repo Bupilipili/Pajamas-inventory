@@ -1,6 +1,6 @@
 {
  "app": "pajama-stockroom",
- "updatedAt": "2026-12-01T18:12:06.333Z",
+ "updatedAt": "2026-12-01T18:12:23.517Z",
  "patterns": {
   "p01": {
    "name": "Santa & Candy Canes",
@@ -166,10 +166,18 @@
     "L": 1,
     "XL": 1,
     "2XL": 1,
-    "3XL": 1,
+    "3XL": 0,
     "3Y": 2
    },
-   "updatedAt": "2026-11-22T19:07:51.759Z"
+   "updatedAt": "2026-12-01T18:12:20.395Z",
+   "sales": {
+    "smx50l1klueij": {
+     "t": "2026-12-01T18:12:19.893Z",
+     "size": "3XL",
+     "price": 35000,
+     "full": 35000
+    }
+   }
   },
   "p07": {
    "name": "Merry Christmas Reindeer",
