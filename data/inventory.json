@@ -1,6 +1,6 @@
 {
  "app": "pajama-stockroom",
- "updatedAt": "2026-12-01T18:10:18.834Z",
+ "updatedAt": "2026-12-01T18:10:48.388Z",
  "patterns": {
   "p01": {
    "name": "Santa & Candy Canes",
@@ -508,7 +508,7 @@
    "sizes": {
     "3Y": 2,
     "4Y": 1,
-    "5Y": 2,
+    "5Y": 1,
     "6Y": 1,
     "7Y": 1,
     "8Y": 2,
@@ -524,7 +524,15 @@
     "2XL": 0,
     "3XL": 0
    },
-   "updatedAt": "2026-11-24T07:00:34.097Z"
+   "updatedAt": "2026-12-01T18:10:45.178Z",
+   "sales": {
+    "smx50j03nh2yj": {
+     "t": "2026-12-01T18:10:44.675Z",
+     "size": "5Y",
+     "price": 25000,
+     "full": 25000
+    }
+   }
   },
   "pmws7dpmvh7rx": {
    "name": "Grey horns jingle",
