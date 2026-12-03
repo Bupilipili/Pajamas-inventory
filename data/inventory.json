@@ -1,6 +1,6 @@
 {
  "app": "pajama-stockroom",
- "updatedAt": "2026-12-01T18:12:35.397Z",
+ "updatedAt": "2026-12-03T15:22:16.254Z",
  "patterns": {
   "p01": {
    "name": "Santa & Candy Canes",
@@ -601,5 +601,11 @@
    }
   }
  },
- "settings": {}
+ "settings": {
+  "prices": {
+   "kids": 20000,
+   "adult": 30000,
+   "updatedAt": "2026-12-03T15:22:12.452Z"
+  }
+ }
 }
